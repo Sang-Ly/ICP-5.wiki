@@ -7,6 +7,8 @@
 ### Approach/Method
 
 ### Workflow
+
+### Circuit Diagram
  
 ### Parameter
 
