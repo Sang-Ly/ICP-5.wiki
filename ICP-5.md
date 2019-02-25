@@ -18,11 +18,18 @@ I made sure that one component is fully working before I started to integrate an
 
 <a href="http://tinypic.com?ref=28lcadl" target="_blank"><img src="http://i65.tinypic.com/28lcadl.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-<a href="http://tinypic.com?ref=2lt0ys7" target="_blank"><img src="http://i68.tinypic.com/2lt0ys7.png" border="0" alt="Image and video hosting by TinyPic"></a>
 ### Circuit Diagram
+<a href="http://tinypic.com?ref=2lt0ys7" target="_blank"><img src="http://i68.tinypic.com/2lt0ys7.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=10hr51c" target="_blank"><img src="http://i67.tinypic.com/10hr51c.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=2yw8l5g" target="_blank"><img src="http://i68.tinypic.com/2yw8l5g.png" border="0" alt="Image and video hosting by TinyPic"></a>
+This is my Node Red Circuit diagram. This is how to connected all the component part together and integrate their function. From the Switch to the change message Node to the output Node. From getting the weather from open weather map to posting the data to Twitter and displaying it in Json and readable message for debug.
  
 ### Parameter
+The parameter I had included for this in class project is Twitter Development Account. Without the Twitter Development Account I would not be able to access the Twitter API key and tokens for me to be able to post on Twitter. Along with the API key I also used several nodes, Switch Node, Change Node, RBE Node, Range Node, HTTP input and ouput Node, File Node, using Web Socket Node and lastly using MQTT Node.
 
 ### Evaluation/Discussion 
+I find it best to work on each component separately before integrating them all together is easier because it allow me to learn what each component does. First I started with the open weather map and link it to Twitter, follow by sending the data using Web Socket and MQTT, after that using the switch node to alter the display message depending on the value I was getting for the input. 
 
 ### Conclusion
