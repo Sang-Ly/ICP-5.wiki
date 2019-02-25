@@ -3,6 +3,9 @@
 Sources Code
 https://github.com/Sang-Ly/ICP-5/blob/master/ICP%205
 
+Video
+https://www.youtube.com/watch?v=KEB0WEVfTQ8&feature=youtu.be
+
 ### Introduction
 Creating an in class project using Node Red. Within Node Red integrate posting a weather stat onto Twitter. Including Switch Node, Change Node, RBE Node, Range Node, HTTP input and ouput Node, File Node, using Web Socket Node and lastly using MQTT Node. Integrate all of them together. 
 
