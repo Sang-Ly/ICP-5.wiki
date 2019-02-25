@@ -12,6 +12,13 @@ The approach that I followed to complete this task was to create each component 
 ### Workflow
 I made sure that one component is fully working before I started to integrate another component to create a big program. I first started with getting the weather data and posting it to my Twitter account. Once I am able to display the weather on my Twitter, I began to integrate both of the Web Socket Node and MQTT for transmitting data and display the data with my output node. Next, I integrated the Switch Node and Range Node which allow me to display different messages for the input value I received from my random generator. After that, I integrated an error exception node to allow me if the value of the random generator is too high than what I wanted. And lastly, I create a web page using HTTP input and output node. In my web page I created a table that the user can click, which will redirect the user to another web page. The other web page which was displaying my file image. Which I used the file node to created that file image.
 
+<a href="http://tinypic.com?ref=2eg5y06" target="_blank"><img src="http://i64.tinypic.com/2eg5y06.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=16awknc" target="_blank"><img src="http://i64.tinypic.com/16awknc.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=28lcadl" target="_blank"><img src="http://i65.tinypic.com/28lcadl.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=2lt0ys7" target="_blank"><img src="http://i68.tinypic.com/2lt0ys7.png" border="0" alt="Image and video hosting by TinyPic"></a>
 ### Circuit Diagram
  
 ### Parameter
